@@ -5,7 +5,10 @@ Cleric is faster with only a shield, he is good to use a Troll nest and Nibelung
 Here are the base and max stats for a Cleric.
 
 STR : Base = 20 / Max = 255
+
 MAG : Base = 0 / Max = 50
+
 DEX : Base = 20 / Max = 55
+
 VIT : Base = 25 / Max = 150
  
